@@ -21,7 +21,7 @@ Subscribe to the mod, enable it in the Paradox Launcher, and launch Hearts of Ir
 Clone the repository into your Hearts of Iron IV mod folder:
 
 ```bash
-git clone https://github.com/klimPaskov/ireland_total_overhaul.git
+git clone https://github.com/hoops-mccann-dev/ireland_total_overhaul.git
 ```
 
 Then enable the mod in the Paradox Launcher.

@@ -1,5 +1,11 @@
 # Ireland Total Overhaul
 
+<p align="center">
+  <a href="https://hoi4factory.app"><img src="https://hoi4factory.app/img/workshop/cards/website.gif" width="100%" alt="HOI4 Factory website"></a>
+  <a href="https://discord.gg/rAXesGcT2t"><img src="https://hoi4factory.app/img/workshop/cards/discord.gif" width="100%" alt="HOI4 Factory Discord"></a>
+  <a href="https://www.youtube.com/@ChaosRedux"><img src="https://hoi4factory.app/img/workshop/cards/youtube.gif" width="100%" alt="Chaos Redux on YouTube"></a>
+</p>
+
 Ireland Total Overhaul is a research-grounded Hearts of Iron IV overhaul for
 Ireland. It combines a large non-linear national focus tree with constitutional
 politics, route-linked decisions and missions, historical event chains,

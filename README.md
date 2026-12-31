@@ -28,7 +28,7 @@ Then enable the mod in the Paradox Launcher.
 
 ## Development setup
 
-This mod uses the repo instructions and skills together with HOI4 Agent Tools.
+This mod uses the repo instructions and skills together with [HOI4 Agent Tools](https://github.com/hoopsmc/hoi4-agent-tools).
 Start the coding agent from this repository root.
 
 1. Install Node.js 22 or 24.
